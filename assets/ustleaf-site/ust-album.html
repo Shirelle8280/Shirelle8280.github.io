@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>科大相册 - 校园植物展示网站</title>
+    <link rel="icon" href="logo.png">
+    <link rel="stylesheet" href="styles.css?v=4">
+    <link rel="stylesheet" href="css/ust-album.css?v=3">
+</head>
+
+<body data-page="album">
+    <header data-site-header></header>
+
+    <!-- Hero Section (Carousel) -->
+    <section class="album-hero" id="album-hero">
+        <div class="carousel-container" id="hero-carousel">
+            <!-- Default Placeholder to prevent black screen -->
+            <div class="carousel-item active">
+                <img src="campus.webp" alt="科大校园">
+                <div class="overlay">
+                    <div class="hero-credit">
+                        <p>By UST Leaf</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Static Title Overlay -->
+        <div class="hero-static-content">
+            <h1>科大校园植物相册</h1>
+            <p class="hero-subtitle">方寸镜头，万千自然</p>
+        </div>
+        <div class="scroll-down">
+            <a href="#album-gallery"><span>﹀</span></a>
+        </div>
+    </section>
+
+    <!-- Gallery Section (Waterfall) -->
+    <section class="album-gallery" id="album-gallery">
+        <div class="gallery-header">
+            <h2>校园植物影像</h2>
+            <p>选自 UST Leaf 现有植物资料库，仅作浏览展示</p>
+        </div>
+
+        <div class="masonry-grid" id="masonry-grid">
+            <!-- Grid items injected by JS -->
+            <div class="masonry-column"></div>
+            <div class="masonry-column"></div>
+            <div class="masonry-column"></div>
+        </div>
+
+        <div class="loading-state" id="gallery-loading">
+            <div class="spinner"></div> 加载中...
+        </div>
+
+        <div class="album-footer-quote" id="album-footer-quote"
+            style="display:none; text-align: center; padding: 40px 20px; color: #888; cursor: pointer; user-select: none;">
+            一草一木，皆有故事。
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <div class="lightbox-content">
+            <img class="lightbox-image" id="lightbox-img" src="">
+            <div class="lightbox-info">
+                <span id="lb-date" class="lb-date-top"></span>
+
+                <h3 id="lb-photographer"></h3>
+                <div class="lb-meta-list">
+                    <div class="lb-meta-row">
+                        <span class="lb-meta-label">资料来源</span>
+                        <p id="lb-location"></p>
+                    </div>
+                    <div class="lb-meta-row" id="lb-plant-guess-row">
+                        <span class="lb-meta-label">学名</span>
+                        <p id="lb-plant-guess"></p>
+                    </div>
+                </div>
+                <div class="lb-desc-container">
+                    <p class="lb-section-title">补充说明</p>
+                    <p id="lb-desc"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Scripts -->
+    <script src="js/runtime-config.js?v=1"></script>
+    <script src="js/plants-data.js?v=1"></script>
+    <script src="js/embed-bridge.js?v=1"></script>
+    <script src="js/image-manifest.js?v=1"></script>
+    <script src="js/responsive-images.js?v=1"></script>
+    <script src="js/shared-album-utils.js?v=2"></script>
+    <script src="js/static-album.js?v=1"></script>
+    <script src="js/ust-album.js?v=3"></script>
+    <script src="js/site-content.js"></script>
+    <script src="js/site-shell.js"></script>
+    <script src="scripts.js"></script>
+
+</body>
+
+</html>
