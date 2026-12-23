@@ -284,11 +284,12 @@ img{max-width:100%;display:block}
 /* About Section */
 .about-stack{display:flex;flex-direction:column;gap:20px;padding-bottom:0}
 .about-sheet{position:relative;background:linear-gradient(127deg,#f7f4ee,#fffefb 62%);border:1px solid #e1dbd1;border-radius:24px;padding:34px 38px;box-shadow:0 4px 16px #3a30220a;isolation:isolate}
-.about-sheet h3{font-size:22px;font-weight:590;letter-spacing:-.6px;margin:14px 0;color:#28231d}
+.about-head{display:flex;align-items:center;gap:12px;margin:0 0 14px;flex-wrap:nowrap}
+.about-sheet h3{font-size:19.5px;font-weight:590;letter-spacing:-.45px;line-height:1.35;margin:0;color:#28231d;white-space:nowrap}
 .about-sheet p{color:#5c544a;font-size:14px;line-height:1.92;margin-bottom:14px;max-width:540px}
 .about-sheet p:last-of-type{margin-bottom:0}
 .about-sheet p strong{font-weight:600;color:#2c261f}
-.sheet-number{font-size:10.5px;font-weight:560;letter-spacing:1.4px;color:#8e816e}
+.sheet-number{flex-shrink:0;white-space:nowrap;font-size:10.5px;font-weight:600;letter-spacing:1.2px;color:#8e816e;padding-right:12px;border-right:1px solid #dfd7c9;line-height:1.2}
 .about-one{padding-right:240px;min-height:206px}
 .about-two{padding-right:220px;min-height:198px}
 .about-three{padding-right:228px;min-height:218px}
@@ -367,6 +368,8 @@ dialog[open]{animation:dialog-in .32s var(--ease)}
   .hero{grid-template-columns:1fr 232px;gap:20px}
   .cover-stage{scale:.9;transform-origin:right center}
   .ruled{font-size:14.5px;white-space:normal;line-height:1.9;padding:6px 0}
+  .about-head{flex-wrap:wrap;row-gap:6px}
+  .about-sheet h3{white-space:normal;font-size:18.5px}
 }
 @media(max-width:920px){
   .stage-badge,.card-cursor{display:none!important}
@@ -441,8 +444,10 @@ dialog[open]{animation:dialog-in .32s var(--ease)}
   .blue-bar-foot{padding:14px 16px;gap:12px}
   .about-stack{gap:16px}
   .about-sheet{border-radius:20px;padding:24px 22px;min-height:0}
+  .about-head{flex-wrap:wrap;gap:6px 10px;margin-bottom:12px}
+  .sheet-number{padding-right:10px}
   .about-one{padding-bottom:192px;padding-right:22px}
-  .about-sheet h3{font-size:20px;margin-top:12px}
+  .about-sheet h3{font-size:18.5px;white-space:normal}
   .about-sheet p{font-size:13.5px;line-height:1.88}
   .sewn-note{right:22px;top:auto;bottom:20px;width:166px;font-size:14.5px;padding:18px 16px 15px 18px}
   .about-two{padding:24px 22px 118px;min-height:0}
