@@ -289,19 +289,19 @@ img{max-width:100%;display:block}
 .about-sheet p:last-of-type{margin-bottom:0}
 .about-sheet p strong{font-weight:600;color:#2c261f}
 .sheet-number{font-size:10.5px;font-weight:560;letter-spacing:1.4px;color:#8e816e}
-.about-one{padding-right:240px;min-height:232px}
-.about-two{padding-right:220px;min-height:218px}
-.about-three{padding-right:228px;min-height:244px}
-.focus-pills{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0}
+.about-one{padding-right:240px;min-height:206px}
+.about-two{padding-right:220px;min-height:198px}
+.about-three{padding-right:228px;min-height:218px}
+.focus-pills{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}
 .focus-pills span{font-size:12px;padding:4px 12px;border-radius:99px;background:#f4efe6;border:1px solid #e5ddd0;color:#584f44}
-.sewn-note{position:absolute;right:34px;top:46px;width:176px;padding:22px 18px 18px 20px;background:repeating-linear-gradient(0deg,#5a3f1f08 0 1px,transparent 1px 3px),repeating-linear-gradient(90deg,#5a3f1f08 0 1px,transparent 1px 3px),#f4e7cf;border-radius:4px;box-shadow:2px 8px 12px #4a382024;transform:rotate(4deg);font:15.5px/1.75 "Kaiti SC",KaiTi,serif;color:#6e5836;outline:1.5px dashed #c49a5b;outline-offset:-8px}
+.sewn-note{position:absolute;right:34px;top:32px;width:176px;padding:20px 18px 16px 20px;background:repeating-linear-gradient(0deg,#5a3f1f08 0 1px,transparent 1px 3px),repeating-linear-gradient(90deg,#5a3f1f08 0 1px,transparent 1px 3px),#f4e7cf;border-radius:4px;box-shadow:2px 8px 12px #4a382024;transform:rotate(4deg);font:15.5px/1.75 "Kaiti SC",KaiTi,serif;color:#6e5836;outline:1.5px dashed #c49a5b;outline-offset:-8px}
 .sewn-note:before,.sewn-note:after{content:"×";position:absolute;top:3px;font:700 16px/1 sans-serif;color:var(--rose)}
 .sewn-note:before{left:9px}
 .sewn-note:after{right:9px}
 .sewn-note>span{display:block;font:italic 11.5px Georgia,serif;color:#9c7f53;margin-bottom:10px}
-.scribble{position:absolute;right:46px;top:54px;transform:rotate(-7deg);font:italic 42px/1.1 Georgia,serif;color:#c3b8a7;letter-spacing:-1.6px}
+.scribble{position:absolute;right:46px;top:36px;transform:rotate(-7deg);font:italic 40px/1.1 Georgia,serif;color:#c3b8a7;letter-spacing:-1.6px}
 .scribble em{color:#867255}
-.eval-stamp{position:absolute;right:34px;top:46px;width:166px;padding:18px 16px 16px;background:#fbf9f4;border:1px solid #dfd7c9;border-radius:10px;box-shadow:2px 7px 14px #3c312217;transform:rotate(3deg);outline:1.5px dashed #b9c7dc;outline-offset:-6px}
+.eval-stamp{position:absolute;right:34px;top:36px;width:166px;padding:18px 16px 16px;background:#fbf9f4;border:1px solid #dfd7c9;border-radius:10px;box-shadow:2px 7px 14px #3c312217;transform:rotate(3deg);outline:1.5px dashed #b9c7dc;outline-offset:-6px}
 .eval-stamp>span{display:block;font:italic 11.5px Georgia,serif;color:#5d78a6;margin-bottom:9px;letter-spacing:.3px}
 .eval-stamp ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
 .eval-stamp li{display:flex;align-items:center;gap:7px;font-size:13px;font-weight:540;color:#4a4339;padding-bottom:5px;border-bottom:1px dashed #e6dfd2}
